@@ -14,6 +14,8 @@ After analyzing the Shopify App Store data, I found a few interesting patterns:
 - The categories with the most apps are **Sales and Conversion (49 apps)**, **SEO (48 apps)**, and **Reviews and Ratings (45 apps)**.
 - Reviews increased from **2,151 in 2023 to 3,804 in 2024**, which is a **76.85% increase** from the previous year.
 
+**Data Cleaning Note:** The original reviews dataset contained 8,240 rows. I removed 240 duplicate review IDs and excluded 20 reviews with invalid ratings (0 or 6), leaving 7,980 valid reviews for the analysis.
+
 ## Business Impact
 
 Overall, the data shows that customers are generally happy with the apps available on Shopify, based on the average rating of 4.19.
